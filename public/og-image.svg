@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#09090B" />
+  <rect x="40" y="40" width="1120" height="550" rx="32" fill="#121216" stroke="#27272A" stroke-width="2" />
+  <rect x="88" y="88" width="96" height="96" rx="26" fill="#0055FF" />
+  <path d="M136 108L164 122V144C164 160 152 174 136 179C120 174 108 160 108 144V122L136 108Z" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" fill="rgba(255,255,255,0.1)" />
+  <path d="M118 152L130 137L140 146L155 128" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="155" cy="128" r="5" fill="#10B981" />
+  <text x="210" y="138" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="44" font-weight="800">Alliance-strategy</text>
+  <text x="210" y="178" fill="#94A3B8" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="24" font-weight="600">Institutional Quant Signals · XAU/USD · Crypto · Solana Meme Coins</text>
+  <rect x="88" y="246" width="1024" height="1" fill="#27272A" />
+  <rect x="88" y="290" width="320" height="190" rx="20" fill="#09090B" stroke="#27272A" stroke-width="2" />
+  <text x="116" y="340" fill="#F59E0B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="22" font-weight="700">XAU/USD &amp; Crypto</text>
+  <text x="116" y="384" fill="#E2E8F0" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20">Multi-Timeframe Confluence</text>
+  <text x="116" y="422" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="18">EMA 20/50/200 · VWAP · Risk/Reward</text>
+  <rect x="440" y="290" width="320" height="190" rx="20" fill="#09090B" stroke="#27272A" stroke-width="2" />
+  <text x="468" y="340" fill="#10B981" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="22" font-weight="700">Solana Meme Radar</text>
+  <text x="468" y="384" fill="#E2E8F0" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20">Transparent Risk Score 0–100</text>
+  <text x="468" y="422" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="18">Liquidity · Imbalance · Watchlist</text>
+  <rect x="792" y="290" width="320" height="190" rx="20" fill="#09090B" stroke="#0055FF" stroke-width="2" />
+  <text x="820" y="340" fill="#60A5FA" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="22" font-weight="700">Security-First Stack</text>
+  <text x="820" y="384" fill="#E2E8F0" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20">Server-Verified BEP20 &amp; VIP</text>
+  <text x="820" y="422" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="18">scrypt · Deposit Intents · Mini App</text>
+  <text x="88" y="544" fill="#64748B" font-family="IBM Plex Mono, monospace" font-size="18">Telegram Mini App · Real-Time Binance / BingX / DexScreener</text>
+</svg>

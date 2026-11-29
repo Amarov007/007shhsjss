@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Alliance-strategy | توصيات الذهب والكريبتو وعملات الميم",
+  "short_name": "Alliance",
+  "description": "منصة Alliance-strategy للتحليل الكمي وتوصيات الذهب XAU/USD والعملات الرقمية ولوحة عملات ميم Solana وتقييم المخاطر.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "theme_color": "#09090B",
+  "background_color": "#09090B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

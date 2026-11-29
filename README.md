@@ -1,11 +1,44 @@
-<div align="center">
+# Alliance-strategy
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+منصة تحليل كمي متكاملة لتوصيات الذهب (`XAU/USD`) والعملات الرقمية وعملات ميم شبكة **Solana**، مبنية بواجهة عربية `RTL` تدعم الوضعين الليلي والنهاري وتعمل كتطبيق ويب مستقل وتطبيق مصغّر داخل تيليغرام (`Telegram Mini App`).
 
-  <h1>Built with AI Studio</h2>
+## المعمارية التقنية
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **الواجهة الأمامية**: React 19 + TypeScript + Vite + Tailwind CSS v4.
+- **الخادم الخلفي**: Express + TypeScript (`tsx`) مع قاعدة بيانات `node:sqlite` دائمة في `DATA_DIR/deposits.db`.
+- **المصادقة والأدوار والأموال**: الخادم هو المرجع الوحيد للهوية، كلمات المرور (`scrypt`)، الجلسات الموقعة (`HMAC-SHA256` مع `token_version`)، صلاحيات الإدارة، الأرصدة، طلبات الإيداع الفريدة (`deposit-intent`)، والاشتراكات (`subscriptions`).
+- **قسم عملات الميم (Solana Meme Coins)**:
+  - وكيل خادم مخبّأ (`/api/memes/trending`، تخزين مؤقت 45 ثانية مع تقييد معدل الطلبات) لجلب أزواج Solana المباشرة من DexScreener.
+  - درجة مخاطرة شفافة `0–100` (`Low` / `Medium` / `High` / `Extreme`) مبنية على عمق السيولة، نسبة السيولة للقيمة السوقية، عمر التوكن، عدم توازن الشراء/البيع، طفرة الحجم، وفحوصات بيانات العقد المتاحة.
+  - إشارات تداول محفوظة في SQLite (`meme_signals`) وسجل أداء فعلي، مع تأخير وتعتيم للمستخدم المجاني وإتاحة فورية لمشتركي VIP، وقائمة مراقبة شخصية مرتبطة بإشعارات بوت تيليغرام.
+- **إخلاء مسؤولية الروابط الخارجية**: أزرار `Trade on Pump.fun` توجه إلى رابط الإحالة الخاص بالمنصة (`https://pump.fun/u/AMAROV0077`) مع وسم `rel="noopener noreferrer sponsored"` وإفصاح واضح بجانب الرابط.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## متطلبات التشغيل
 
-</div>
+- **Node.js**: `>= 22.13.0` (مطلوب لتشغيل `node:sqlite` المدمجة).
+
+## إعداد البيئة والتشغيل المحلي
+
+1. انسخ ملف البيئة النموذجي:
+   ```bash
+   cp .env.example .env
+   ```
+2. عيّن المتغيرات الأساسية في `.env`:
+   - `SESSION_SECRET`: مفتاح سري طويل وعشوائي لتوقيع جلسات المصادقة.
+   - `ADMIN_EMAILS`: بريد المشرف (أو قائمة مفصولة بفواصل).
+   - `ADMIN_PASSWORD`: كلمة مرور المشرف الأولية (8 أحرف على الأقل) عند التهيئة الأولى.
+   - `DATA_DIR`: مسار مجلد قاعدة البيانات الدائمة (الافتراضي `./data`).
+   - `BSC_MIN_CONFIRMATIONS`: الحد الأدنى لتأكيدات شبكة BSC قبل قبول الإيداع (الافتراضي `12`).
+   - `TELEGRAM_BOT_TOKEN` و `TELEGRAM_BOT_USERNAME` و `TELEGRAM_WEBHOOK_SECRET` (إلزامي في الإنتاج).
+3. تثبيت الاعتماديات وتشغيل المنصة:
+   ```bash
+   npm install
+   npm run dev
+   ```
+4. البناء والتشغيل للإنتاج:
+   ```bash
+   npm run build
+   npm start
+   ```
+
+> **تنبيه مخاطر**: جميع التحليلات والإشارات لأغراض معلوماتية وتعليمية ولا تُعد نصيحة مالية. تداول العملات الرقمية وعملات الميم ينطوي على مخاطر مرتفعة قد تصل إلى خسارة كامل رأس المال.
